@@ -6,6 +6,12 @@
 </head>
 <body>
     <h1>Device Orientation</h1>
+
+    <h1 id="count">0</h1>
+    <button onclick="document.getElementById('count').textContent = parseInt(document.getElementById('count').textContent) + 1">
+        User Gesture button
+    </button>
+
     <button id="requestBtn">Request Permission</button>
     <div id="data">
         <p>Alpha: <span id="alpha">-</span></p>
